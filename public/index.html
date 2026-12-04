@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolanaScope — Today's Solana market, in plain English</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <div class="mast-top">
+        <span id="dateLine" class="mast-date">Loading today's brief…</span>
+        <button id="refreshBtn" class="chip">↻ Refresh</button>
+      </div>
+      <h1>SolanaScope</h1>
+      <p class="tagline">The daily Solana briefing — what moved, what's brand new, and what it means, in plain English.</p>
+    </header>
+
+    <section class="hero">
+      <div class="hero-main">
+        <div class="hero-label">Solana (SOL) <span id="solVerified" class="verified" hidden>✓ Verified on Solana</span></div>
+        <div class="hero-price-row">
+          <span id="solPrice" class="hero-price">—</span>
+          <span id="solChange" class="hero-change">—</span>
+        </div>
+        <div class="hero-sub">in the last 24 hours</div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-label">SOL market cap</div>
+          <div id="solMcap" class="stat-num">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">SOL 24h trading volume</div>
+          <div id="solVol" class="stat-num">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Ecosystem market cap*</div>
+          <div id="ecoMcap" class="stat-num">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Ecosystem 24h change*</div>
+          <div id="ecoChange" class="stat-num">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Ecosystem 24h volume*</div>
+          <div id="ecoVol" class="stat-num">—</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Established tokens up today</div>
+          <div id="ecoBreadth" class="stat-num">—</div>
+        </div>
+      </div>
+      <p class="updated-line">Market data <span id="heroUpdated" class="updated"></span></p>
+      <p id="heroError" class="error" hidden></p>
+    </section>
+
+    <section class="insights">
+      <h2>What this means</h2>
+      <div id="insightBox" class="insight-box">
+        <p class="loading">Reading today's numbers…</p>
+      </div>
+    </section>
+
+    <section class="movers">
+      <div class="section-head">
+        <h2>Top movers — established tokens</h2>
+        <span id="moversUpdated" class="updated"></span>
+      </div>
+      <p class="section-note">The biggest rises and falls in the last 24 hours among tokens with a market cap of $10 million or more, from CoinGecko's Solana Ecosystem category.</p>
+      <div class="mover-cols">
+        <div>
+          <h3 class="up-title">▲ Top gainers</h3>
+          <div id="gainersList"></div>
+        </div>
+        <div>
+          <h3 class="down-title">▼ Top losers</h3>
+          <div id="losersList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pools">
+      <div class="section-head">
+        <h2>Fresh pools — the newest corners of the market</h2>
+        <span id="poolsUpdated" class="updated"></span>
+      </div>
+      <p class="section-note">Brand-new trading pools on Solana exchanges (DEXs). Every pool here is a Solana pool by definition. New pools are where the newest — and riskiest — tokens trade.</p>
+      <div id="poolsList"></div>
+    </section>
+
+    <section class="trending">
+      <div class="section-head">
+        <h2>Trending on Solana</h2>
+        <span id="trendingUpdated" class="updated"></span>
+      </div>
+      <p class="section-note">The Solana pools everyone is trading right now, according to CoinGecko's onchain data.</p>
+      <div id="trendingList"></div>
+    </section>
+
+    <section class="card">
+      <h2>Today's card — take it with you</h2>
+      <p class="section-note">A one-picture summary of today's brief, generated fresh from the same live data. Share it anywhere.</p>
+      <img id="cardImg" class="card-img" src="/api/card" alt="SolanaScope daily summary card">
+      <p><a id="cardDownload" class="download-btn" href="/api/card" download="solanascope-daily-card.svg">⬇ Download today's card (SVG)</a></p>
+    </section>
+
+    <footer>
+      <p>Market data from <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> · Token verification read directly from the Solana blockchain · Built for the Long Tail hackathon</p>
+      <p>*Ecosystem figures combine the 250 biggest tokens in CoinGecko's Solana Ecosystem category. Briefings refresh every 5 minutes; each section shows when its data was fetched.</p>
+      <p class="disclaimer">Information only, not financial advice. Prices can change quickly — check the live numbers before making any decision.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
