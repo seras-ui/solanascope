@@ -2,7 +2,8 @@
 
 A daily Solana market briefing in plain English — what moved, what's brand new, and what it means.
 
-**Live demo: _to be added after deploy_**
+**Live demo: https://solanascope.netlify.app/**
+**Demo video: https://youtu.be/5rTrb5Yik0Y**
 
 SolanaScope is a one-page newspaper for the Solana market, rebuilt from live data every 5 minutes. It leads with SOL's price, adds a snapshot of the whole Solana ecosystem, lists the day's top gainers and losers among established tokens, shows the newest (and riskiest) trading pools and what's trending, and finishes with a short "What this means" summary written by rules from the day's actual numbers. Every brief also generates a shareable daily summary card as a downloadable SVG.
 
