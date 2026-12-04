@@ -1,0 +1,1 @@
+{"description":"SolanaScope — a daily Solana market briefing in plain English from live CoinGecko data, built for the Long Tail hackathon (CoinGecko API + Solana).","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"solanascope","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
